@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit AI Assistant</Name>
+    <!-- ВАЖНО: Обновите путь к DLL после сборки проекта -->
+    <!-- Используйте абсолютный путь или относительный путь от папки AddIns -->
+    <!-- Примеры: -->
+    <!-- <Assembly>C:\AddIns\RevitAiAssistant.Addin.dll</Assembly> -->
+    <!-- <Assembly>RevitAiAssistant.Addin.dll</Assembly> (если DLL в той же папке, что и .addin файл) -->
+    <Assembly>RevitAiAssistant.Addin.dll</Assembly>
+    <FullClassName>RevitAiAssistant.Addin.App.App</FullClassName>
+    <ClientId>12345678-1234-1234-1234-123456789012</ClientId>
+    <VendorId>YourCompany</VendorId>
+    <VendorDescription>AI Assistant для Autodesk Revit</VendorDescription>
+    <Text>AI Assistant</Text>
+  </AddIn>
+</RevitAddIns>
+
